@@ -1,35 +1,13 @@
-# CS330 Final Project
+# CS 330: Computational Graphics and Visualization
 
-## Project Overview
+## How Do I Approach Designing Software?
 
-This project was completed for CS 330: Computational Graphics and Visualization at Southern New Hampshire University. The goal of the project was to create a 3D scene in OpenGL using C++ while applying the concepts learned throughout the course.
+Working on my 3D scene helped me understand how important planning is when designing software. For my final project, I decided to create a desk scene with a laptop, book, coffee mug, and floor because I wanted to use objects that people would recognize. I started by figuring out which basic shapes I could use to create each object. From there, I worked on positioning, scaling, and rotating everything so the scene would come together. I learned that breaking a larger project into smaller parts makes it easier to manage. This is something I plan to continue doing in future programming projects.
 
-For my final project, I created a study desk scene that includes a laptop, a book, a coffee mug, and a desk surface. I chose this scene because it contains everyday objects that can be built using simple 3D shapes while still creating a realistic environment.
+## How Do I Approach Developing Programs?
 
-## Features
+One thing this course taught me is that programming takes patience and a lot of trial and error. While working on my project, I had to make changes, test my code, and figure out what was causing problems when something did not work correctly. I also learned how to organize my code into separate functions to make it easier to understand and manage. Throughout the milestones, I became more comfortable working with OpenGL and using keyboard and mouse controls to navigate my scene. I still struggled with certain features, especially textures, lighting, and different camera views, but those challenges helped me understand what I need to practice more.
 
-- Multiple 3D objects built from basic meshes
-- Object transformations using scaling, rotation, and translation
-- Camera movement with keyboard controls
-- Mouse controls for changing the camera view
-- Interactive 3D environment created with OpenGL and C++
+## How Can Computer Science Help Me Reach My Goals?
 
-## Controls
-
-- **W / S** - Move forward and backward
-- **A / D** - Move left and right
-- **Q / E** - Move up and down
-- **Mouse** - Look around the scene
-
-## What I Learned
-
-This project helped me gain a better understanding of how 3D graphics applications are built. I learned how to create and position objects in a scene, work with camera controls, and organize code into reusable functions. It also gave me hands-on experience working with OpenGL and applying the concepts covered throughout the course.
-
-## Author
-
-Chetra Burton
-
-## Course
-
-CS 330 Computational Graphics and Visualization  
-Southern New Hampshire University
+This course helped me see how programming and creativity can work together to create something interactive. Before taking this class, I did not realize how much work went into making even a simple 3D scene. Learning about shapes, camera movement, lighting, and transformations gave me skills that I can continue building on throughout my education. As I work toward my degree and future career in technology, I believe the problem-solving and programming experience I gained will be useful. I know I still have more to learn, but I am proud of the progress I made and look forward to improving my skills.
